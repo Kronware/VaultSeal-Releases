@@ -1,14 +1,14 @@
 =================================================
 VaultSeal Release Summary
 =================================================
-Version Code:   278
-Version Name:   1.0.278
-Build Target:   all
-Build Date:     2026-10-18T20:12:03Z
-Git Commit:     c44891ae299aaa400bbea4a12cc29a7e408d166f
+Version Code:   285
+Version Name:   1.0.285
+Build Target:   desktop
+Build Date:     2026-12-03T15:16:22Z
+Git Commit:     e2f54f8aeee91899ac0ca2f8d5e27e60150e4fd3
 
 Artifacts:
-  - vaultseal-v1.0.278-278.aab (18M, SHA256: 2bdb1930d2b13ac1b23dbf03751f6c4e967f0d5cda4bfc1036f582bfb822d0c1)
-  - vaultseal-v1.0.278-278.apk (11M, SHA256: 06b12ee953715b15433c3f7b2a9cca9ab2d41fbf1e8ef79c3d28ac33c44aef26)
-  - vaultseal-v1.0.278-278-linux-amd64.deb (115M, SHA256: 6b820b2459855599edaab3cfe7ebcfd0d6cc4f26a480515598036e1b854e49c8)
-  - vaultseal-v1.0.278-278-windows-setup.exe (116M, SHA256: 74818181d7bc1789a58f05863468ca940012185a4c1842fd16a163eb312a7844)
+  - vaultseal-v1.0.284-284.aab (18M, SHA256: 5646f4aa7eaa5e1faa32230c943578d65e29e08c016da2cc7d5a69cdaa2a5358)
+  - vaultseal-v1.0.284-284.apk (11M, SHA256: 46eb0e41263da37afd183add04e652fb4d051dc6a89cabbf02f68ac434d46101)
+  - vaultseal-v1.0.285-285-linux-amd64.deb (115M, SHA256: dbca6e57a60629a4ba77f81f6cd510606c85761a7a9d909789825388344c698a)
+  - vaultseal-v1.0.285-285-windows-setup.exe (116M, SHA256: f15ea955282ac5e922d7d63ea66bccfd8bfda229da1bcab8004f68ab7ed98a14)
