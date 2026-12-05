@@ -24,8 +24,8 @@ modules:
       - tar -xzf OpenJDK17U-jre_x64_linux_hotspot_17.0.20.1_1.tar.gz --strip-components=1 -C /app/lib/vaultseal/runtime
     sources:
       - type: file
-        url: https://media.githubusercontent.com/media/Kronware/VaultSeal-Releases/97c0a0d507d8de73b8e83dd452c1a95f5dc37f6a/vaultseal-desktop.jar
-        sha256: d7ac3ffcdc77fe2849e03ad161dc7e671586ec151def60b2a700f285983be5bd
+        url: https://media.githubusercontent.com/media/Kronware/VaultSeal-Releases/7bf4eccefa08884818a07d5a9ed7f1d32e1fcf58/vaultseal-desktop.jar
+        sha256: 5c1a08f1fe3a4102f7a8b817ceffd9459022cfc6ad7d4e89f8233519e903bc34
         dest-filename: VaultSeal.jar
       - type: file
         url: https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-jre_x64_linux_hotspot_17.0.20.1_1.tar.gz

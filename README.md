@@ -2,11 +2,15 @@
 
 Official public binary distribution repository for **VaultSeal** by [Kronware](https://kronware.io/vaultseal/).
 
-### Latest Version: `1.0.285` (Build 285)
+### Latest Version: `1.0.286` (Build 286)
 
-- **[Download Linux Debian Package (.deb)](https://media.githubusercontent.com/media/Kronware/VaultSeal-Releases/97c0a0d507d8de73b8e83dd452c1a95f5dc37f6a/vaultseal-linux-amd64.deb)**
-- **[Download Windows Setup Installer (.exe)](https://media.githubusercontent.com/media/Kronware/VaultSeal-Releases/97c0a0d507d8de73b8e83dd452c1a95f5dc37f6a/vaultseal-windows-setup.exe)**
-- **[Download Linux Flatpak payload (.jar)](https://media.githubusercontent.com/media/Kronware/VaultSeal-Releases/97c0a0d507d8de73b8e83dd452c1a95f5dc37f6a/vaultseal-desktop.jar)**
+- **[Download Android APK (.apk)](https://media.githubusercontent.com/media/Kronware/VaultSeal-Releases/7bf4eccefa08884818a07d5a9ed7f1d32e1fcf58/vaultseal.apk)**
+- **[Download Android App Bundle (.aab)](https://media.githubusercontent.com/media/Kronware/VaultSeal-Releases/7bf4eccefa08884818a07d5a9ed7f1d32e1fcf58/vaultseal.aab)**
+- **[Download Linux Debian Package (.deb)](https://media.githubusercontent.com/media/Kronware/VaultSeal-Releases/7bf4eccefa08884818a07d5a9ed7f1d32e1fcf58/vaultseal-linux-amd64.deb)**
+- **[Download Windows Setup Installer (.exe)](https://media.githubusercontent.com/media/Kronware/VaultSeal-Releases/7bf4eccefa08884818a07d5a9ed7f1d32e1fcf58/vaultseal-windows-setup.exe)**
+- **[Download Linux Flatpak payload (.jar)](https://media.githubusercontent.com/media/Kronware/VaultSeal-Releases/7bf4eccefa08884818a07d5a9ed7f1d32e1fcf58/vaultseal-desktop.jar)**
+- **[Download Windows x64 Enterprise Installer (.msi)](https://media.githubusercontent.com/media/Kronware/VaultSeal-Releases/7bf4eccefa08884818a07d5a9ed7f1d32e1fcf58/vaultseal-windows-setup.msi)**
+- **[Download Linux x64 Flatpak Bundle (.flatpak)](https://media.githubusercontent.com/media/Kronware/VaultSeal-Releases/7bf4eccefa08884818a07d5a9ed7f1d32e1fcf58/vaultseal-linux-amd64.flatpak)**
 
 Artifacts are tracked with Git LFS. Download links are pinned to the verified binary commit.
 
